@@ -1,0 +1,4 @@
+interface:
+  display_name: "M-1798 HD-2D Game Production"
+  short_description: "Build an original complete HD-2D game slice"
+  default_prompt: "Use $m-1798 to plan, build, test, and package an original playable HD-2D story-game slice."

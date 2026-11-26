@@ -1,0 +1,13 @@
+# Local editor and operating-system noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache used by validation helpers
+__pycache__/
+*.py[cod]
+
+# Local build and package output
+dist/
+build/
+.tmp/
